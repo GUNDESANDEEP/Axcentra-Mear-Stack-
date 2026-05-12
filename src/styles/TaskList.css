@@ -1,0 +1,13 @@
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.task-list:empty::after {
+  content: 'No tasks found';
+  text-align: center;
+  color: #999;
+  padding: 2rem;
+  font-style: italic;
+}
